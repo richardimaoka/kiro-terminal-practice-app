@@ -8,13 +8,14 @@ This feature involves creating a simple Next.js application that helps users pra
 
 ### Requirement 1
 
-**User Story:** As a learner, I want to see terminal commands displayed with a typewriter animation, so that I can follow along with the tutorial in an engaging way.
+**User Story:** As a learner, I want to see terminal commands displayed with a typewriter animation and flickering cursor, so that I can follow along with the tutorial in an engaging and realistic way.
 
 #### Acceptance Criteria
 
 1. WHEN the application loads THEN the system SHALL display the first command with a typewriter animation effect
 2. WHEN a command is being displayed THEN the system SHALL animate each character appearing sequentially to simulate typing
-3. WHEN the typewriter animation completes THEN the system SHALL show a "next" button for user interaction
+3. WHEN displaying commands THEN the system SHALL show a flickering cursor animation to simulate an actual terminal
+4. WHEN the typewriter animation completes THEN the system SHALL show a "next" button for user interaction
 
 ### Requirement 2
 
